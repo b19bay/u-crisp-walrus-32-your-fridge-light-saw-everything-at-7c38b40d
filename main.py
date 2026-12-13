@@ -1,6 +1,6 @@
 import os
 
-LINE = "'DANA — WORK LUNCH,' said the tape. 'Just checking,' you lied, fork in her meatloaf. Blame Marcus at breakfast; I'm staying lit through the seal."
+LINE = "'DANA — WORK LUNCH,' said the tape. 'Just checking,' you lied, fork in her meatloaf. Blame Marcus at breakfast; I'm staying lit till the glow brings Dana in."
 
 
 def main() -> None:
